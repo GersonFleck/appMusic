@@ -4,7 +4,7 @@
     "slug": "meuAppMusicFixed",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/image/image/icon.png",
     "scheme": "meuappmusicfixed",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -38,7 +38,11 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-video",
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true,
